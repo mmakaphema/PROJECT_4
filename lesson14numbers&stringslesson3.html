@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Numbers and strings p1&2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <p id="textOutput"></p>
+
+
+    <script>
+      var text1 = "10";
+      var text2 = "2";
+
+
+      var num1 = stringToNumber(text1);
+      var num2 = stringToNumber(text2);
+
+      if(isNaN(num1)|| isNaN(num2)) {
+document.getElementById("textOutput").innerHTML = "You have not entered a valid"
+      } else {
+        document.getElementById("textOutput").innerHTML = num1 + num2;
+      }
+function stringToNumber(text) {
+    return parseInt(text);
+}
+
+
+      document.getElementById("textOutput").innerHTML = text1 - text2;
+
+      function stringToNumber(text) {
+        return parseInt(text);
+      }
+    </script>
+  </body>
+</html>

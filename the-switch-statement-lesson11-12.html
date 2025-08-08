@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>lesson 11-SWITCH</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <label for="weather"> How is the current weather? </label>
+    <select id="weather">
+      <option value="Rainy">Rainy</option>
+      <option value="Sunny">Sunny</option>
+      <option value="Cold">Cold</option>
+      <option value="Cloudy with a chance of meatballs">Cloudy</option>
+      <option value="Snowy">Snowy</option>
+      <option value="Windy">Windy</option>
+    </select>
+    <a href="#" onclick="pressButton()">GO!</a>
+    <h1><p id="textOutput">Weather advice:</p></h1>
+
+    <script>
+      function pressButton() {
+        var selectWeather = document.getElementById("weather").value;
+        var advice;
+        switch (selectWeather) {
+          case "Rainy":
+            advice = "Hold on tight to your umbrellas and rain coats🧥☔!";
+            break;
+
+          case "Sunny":
+            advice =
+              "Make sunscreen your best friend! Do not forget your umbrella😎.";
+            break;
+
+          case "Cold":
+            advice = "Keep yourself warm with a comfy jacket and warm tea!🍵☕";
+            break;
+
+          case "Cloudy with a chance of meatballs":
+            advice = "Dress warm!☁️";
+            break;
+
+          case "Windy":
+            advice = "Be sure to not let the dust in your eyes!🍃🌬️";
+            break;
+
+          case "Snowy":
+            advice =
+              "Dress warmly along with gloves before you build that snowman❄️☃️";
+            break;
+        }
+        document.getElementById("textOutput").innerHTML =
+          "Weather advice: " + advice;
+      }
+    </script>
+  </body>
+</html>

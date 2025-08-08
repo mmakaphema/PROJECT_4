@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <p>Welcome. Please login😊</p>
+
+    <form>
+      <label for="usernameInput">Username: </label>
+      <input type="text" id="usernameInput" /> <br />
+      <label for="passwordInput">Password: </label>
+      <input type="password" id="passwordInput" />
+      <p id="message"></p>
+      <br />
+      <br />
+      <a href="#" onclick="verifyUser()">Log in </a>
+    </form>
+
+    <script>
+      function verifyUser() {
+        var username = document.getElementById("usernameInput").value;
+        var password = document.getElementById("passwordInput").value;
+
+        checkUserCreds(username, password);
+      }
+
+      function checkUserCreds(username, password) {
+        var systemUsername = "mmakaphema";
+        var systemPassword = "2005";
+
+        if (username == systemUsername && password == systemPassword) {
+          document.getElementById("message").innerHTML =
+            "Correct🫸. Logging you in...😊";
+        } else {
+          document.getElementById("message").innerHTML =
+            "Incorrect username or password☹️.";
+        }
+      }
+    </script>
+  </body>
+</html>
